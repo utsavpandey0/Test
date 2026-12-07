@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Utsav Pande DJ — Party ki jaan, music ka toofan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style> @layer properties; @layer theme, base, components, utilities; @layer theme { :root, :host { --font-sans: "Plus Jakarta Sans","Inter",sans-serif; --font-mono: "JetBrains Mono",monospace; --color-amber-900: #78350f; --color-emerald-300: #6ee7b7; --color-emerald-400: #34d399; --color-emerald-500: #10b981; --color-neutral-300: #d4d4d4; --color-neutral-400: #a3a3a3; --color-neutral-500: #737373; --color-neutral-700: #404040; --color-black: #000; --color-white: #fff; --spacing: 0.25rem; --container-sm: 24rem; --container-md: 28rem; --container-lg: 32rem; --container-2xl: 42rem; --container-3xl: 48rem; --container-4xl: 56rem; --container-7xl: 80rem; --text-xs: 0.75rem; --text-xs--line-height: calc(1 / 0.75); --text-sm: 0.875rem; --text-sm--line-height: calc(1.25 / 0.875); --text-base: 1rem; --text-base--line-height: calc(1.5 / 1); --text-lg: 1.125rem; --text-lg--line-height: calc(1.75 / 1.125); --text-xl: 1.25rem; --text-xl--line-height: calc(1.75 / 1.25); --text-2xl: 1.5rem; --text-2xl--line-height: calc(2 / 1.5); --text-3xl: 1.875rem; --text-3xl--line-height: calc(2.25 / 1.875); --text-5xl: 3rem; --text-5xl--line-height: 1; --font-weight-normal: 400; --font-weight-medium: 500; --font-weight-semibold: 600; --font-weight-bold: 700; --tracking-tight: -0.025em; --tracking-wider: 0.05em; --tracking-widest: 0.1em; --leading-tight: 1.25; --leading-relaxed: 1.625; --radius-xl: 0.75rem; --radius-2xl: 1rem; --ease-out: cubic-bezier(0, 0, 0.2, 1); --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1); --animate-ping: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite; --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; --blur-md: 12px; --blur-xl: 24px; --default-transition-duration: 150ms; --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); --default-font-family: var(--font-sans); --default-mono-font-family: var(--font-mono); --color-offwhite: #F4F4F2; --color-obsidian: #0A0A0A; --color-amberGlow: #F6B94D; --color-amberDeep: #E68A1E; --color-mutedText: #7A7A7A; --animate-marquee: marquee 28s linear infinite; } } @layer base { *, ::after, ::before, ::backdrop, ::file-selector-button { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; } html, :host { line-height: 1.5; -webkit-text-size-adjust: 100%; tab-size: 4; font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"); font-feature-settings: var(--default-font-feature-settings, normal); font-variation-settings: var(--default-font-variation-settings, normal); -webkit-tap-highlight-color: transparent; } hr { height: 0; color: inherit; border-top-width: 1px; } abbr:where([title]) { -webkit-text-decoration: underline dotted; text-decoration: underline dotted; } h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; } a { color: inherit; -webkit-text-decoration: inherit; text-decoration: inherit; } b, strong { font-weight: bolder; } code, kbd, samp, pre { font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace); font-feature-settings: var(--default-mono-font-feature-settings, normal); font-variation-settings: var(--default-mono-font-variation-settings, normal); font-size: 1em; } small { font-size: 80%; } sub, sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseline; } sub { bottom: -0.25em; } sup { top: -0.5em; } table { text-indent: 0; border-color: inherit; border-collapse: collapse; } :-moz-focusring:where(:not(iframe)) { outline: auto; } progress { vertical-align: baseline; } summary { display: list-item; } ol, ul, menu { list-style: none; } img, svg, video, canvas, audio, iframe, embed, object { display: block; vertical-align: middle; } img, video { max-width: 100%; height: auto; } button, input, select, optgroup, textarea, ::file-selector-button { font: inherit; font-feature-settings: inherit; font-variation-settings: inherit; letter-spacing: inherit; color: inherit; border-radius: 0; background-color: transparent; opacity: 1; } :where(select:is([multiple], [size])) optgroup { font-weight: bolder; } :where(select:is([multiple], [size])) optgroup option { padding-inline-start: 20px; } ::file-selector-button { margin-inline-end: 4px; } ::placeholder { opacity: 1; } @supports (not (-webkit-appearance: -apple-pay-button)) or (contain-intrinsic-size: 1px) { ::placeholder { color: currentcolor; @supports (color: color-mix(in lab, red, red)) { color: color-mix(in oklab, currentcolor 50%, transparent); } } } textarea { resize: vertical; } ::-webkit-search-decoration { -webkit-appearance: none; } ::-webkit-date-and-time-value { min-height: 1lh; text-align: inherit; } ::-webkit-datetime-edit { display: inline-flex; } ::-webkit-datetime-edit-fields-wrapper { padding: 0; } ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field { padding-block: 0; } ::-webkit-calendar-picker-indicator { line-height: 1; } :-moz-ui-invalid { box-shadow: none; } button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button { appearance: button; } ::-webkit-inner-spin-button, ::-webkit-outer-spin-button { height: auto; } [hidden]:where(:not([hidden="until-found"])) { display: none !important; } } @layer utilities { .pointer-events-auto { pointer-events: auto; } .pointer-events-none { pointer-events: none; } .absolute { position: absolute; } .fixed { position: fixed; } .relative { position: relative; } .inset-0 { inset: 0px; } .inset-x-\[-15\%\] { inset-inline: -15%; } .top-0 { top: 0px; } .top-4 { top: calc(var(--spacing) * 4); } .top-5 { top: calc(var(--spacing) * 5); } .right-0 { right: 0px; } .right-4 { right: calc(var(--spacing) * 4); } .right-5 { right: calc(var(--spacing) * 5); } .bottom-\[-12\%\] { bottom: -12%; } .left-0 { left: 0px; } .left-4 { left: calc(var(--spacing) * 4); } .z-10 { z-index: 10; } .z-20 { z-index: 20; } .z-30 { z-index: 30; } .z-40 { z-index: 40; } .z-50 { z-index: 50; } .container { width: 100%; @media (width >= 40rem) { max-width: 40rem; } @media (width >= 48rem) { max-width: 48rem; } @media (width >= 64rem) { max-width: 64rem; } @media (width >= 80rem) { max-width: 80rem; } @media (width >= 96rem) { max-width: 96rem; } } .mx-auto { margin-inline: auto; } .my-auto { margin-block: auto; } .mt-0\.5 { margin-top: calc(var(--spacing) * 0.5); } .mt-1 { margin-top: var(--spacing); } .mt-2 { margin-top: calc(var(--spacing) * 2); } .mt-2\.5 { margin-top: calc(var(--spacing) * 2.5); } .mt-3 { margin-top: calc(var(--spacing) * 3); } .mt-4 { margin-top: calc(var(--spacing) * 4); } .mt-5 { margin-top: calc(var(--spacing) * 5); } .mt-6 { margin-top: calc(var(--spacing) * 6); } .mt-7 { margin-top: calc(var(--spacing) * 7); } .mt-8 { margin-top: calc(var(--spacing) * 8); } .mt-12 { margin-top: calc(var(--spacing) * 12); } .mt-14 { margin-top: calc(var(--spacing) * 14); } .mt-16 { margin-top: calc(var(--spacing) * 16); } .mb-1\.5 { margin-bottom: calc(var(--spacing) * 1.5); } .mb-3 { margin-bottom: calc(var(--spacing) * 3); } .mb-4 { margin-bottom: calc(var(--spacing) * 4); } .mb-6 { margin-bottom: calc(var(--spacing) * 6); } .mb-8 { margin-bottom: calc(var(--spacing) * 8); } .mb-16 { margin-bottom: calc(var(--spacing) * 16); } .block { display: block; } .flex { display: flex; } .grid { display: grid; } .hidden { display: none; } .inline-flex { display: inline-flex; } .h-2 { height: calc(var(--spacing) * 2); } .h-2\.5 { height: calc(var(--spacing) * 2.5); } .h-5 { height: calc(var(--spacing) * 5); } .h-6 { height: calc(var(--spacing) * 6); } .h-9 { height: calc(var(--spacing) * 9); } .h-10 { height: calc(var(--spacing) * 10); } .h-11 { height: calc(var(--spacing) * 11); } .h-12 { height: calc(var(--spacing) * 12); } .h-16 { height: calc(var(--spacing) * 16); } .h-40 { height: calc(var(--spacing) * 40); } .h-64 { height: calc(var(--spacing) * 64); } .h-\[1\.5px\] { height: 1.5px; } .h-\[58\%\] { height: 58%; } .h-\[360px\] { height: 360px; } .h-\[460px\] { height: 460px; } .h-auto { height: auto; } .h-full { height: 100%; } .max-h-\[380px\] { max-height: 380px; } .max-h-full { max-height: 100%; } .min-h-\[620px\] { min-height: 620px; } .w-2 { width: calc(var(--spacing) * 2); } .w-2\.5 { width: calc(var(--spacing) * 2.5); } .w-4 { width: calc(var(--spacing) * 4); } .w-5 { width: calc(var(--spacing) * 5); } .w-8 { width: calc(var(--spacing) * 8); } .w-9 { width: calc(var(--spacing) * 9); } .w-10 { width: calc(var(--spacing) * 10); } .w-11 { width: calc(var(--spacing) * 11); } .w-12 { width: calc(var(--spacing) * 12); } .w-64 { width: calc(var(--spacing) * 64); } .w-full { width: 100%; } .w-max { width: max-content; } .max-w-2xl { max-width: var(--container-2xl); } .max-w-3xl { max-width: var(--container-3xl); } .max-w-4xl { max-width: var(--container-4xl); } .max-w-7xl { max-width: var(--container-7xl); } .max-w-lg { max-width: var(--container-lg); } .max-w-md { max-width: var(--container-md); } .max-w-sm { max-width: var(--container-sm); } .shrink-0 { flex-shrink: 0; } .origin-bottom-right { transform-origin: 100% 100%; } .-rotate-\[24deg\] { rotate: calc(24deg * -1); } .transform { transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,); } .animate-marquee { animation: var(--animate-marquee); } .animate-ping { animation: var(--animate-ping); } .animate-pulse { animation: var(--animate-pulse); } .cursor-grab { cursor: grab; } .cursor-pointer { cursor: pointer; } .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); } .flex-col { flex-direction: column; } .flex-wrap { flex-wrap: wrap; } .items-center { align-items: center; } .items-end { align-items: flex-end; } .justify-between { justify-content: space-between; } .justify-center { justify-content: center; } .justify-end { justify-content: flex-end; } .gap-0 { gap: 0px; } .gap-1\.5 { gap: calc(var(--spacing) * 1.5); } .gap-2 { gap: calc(var(--spacing) * 2); } .gap-2\.5 { gap: calc(var(--spacing) * 2.5); } .gap-3 { gap: calc(var(--spacing) * 3); } .gap-4 { gap: calc(var(--spacing) * 4); } .gap-6 { gap: calc(var(--spacing) * 6); } .gap-8 { gap: calc(var(--spacing) * 8); } .gap-10 { gap: calc(var(--spacing) * 10); } .gap-14 { gap: calc(var(--spacing) * 14); } :where(.space-y-2\.5 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-block-start: calc(calc(var(--spacing) * 2.5) * var(--tw-space-y-reverse)); margin-block-end: calc(calc(var(--spacing) * 2.5) * calc(1 - var(--tw-space-y-reverse))); } :where(.space-y-4 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse)); margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse))); } .gap-x-6 { column-gap: calc(var(--spacing) * 6); } .gap-y-1 { row-gap: var(--spacing); } .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .overflow-hidden { overflow: hidden; } .overflow-y-auto { overflow-y: auto; } .scroll-smooth { scroll-behavior: smooth; } .rounded { border-radius: 0.25rem; } .rounded-2xl { border-radius: var(--radius-2xl); } .rounded-\[10px\] { border-radius: 10px; } .rounded-\[24px\] { border-radius: 24px; } .rounded-\[28px\] { border-radius: 28px; } .rounded-full { border-radius: calc(infinity * 1px); } .rounded-xl { border-radius: var(--radius-xl); } .rounded-t-\[32px\] { border-top-left-radius: 32px; border-top-right-radius: 32px; } .border { border-style: var(--tw-border-style); border-width: 1px; } .border-y { border-block-style: var(--tw-border-style); border-block-width: 1px; } .border-t { border-top-style: var(--tw-border-style); border-top-width: 1px; } .border-b { border-bottom-style: var(--tw-border-style); border-bottom-width: 1px; } .border-\[\#111111\]\/40 { border-color: color-mix(in oklab, #111111 40%, transparent); } .border-amberDeep { border-color: var(--color-amberDeep); } .border-amberGlow\/40 { border-color: color-mix(in srgb, #F6B94D 40%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-amberGlow) 40%, transparent); } } .border-amberGlow\/70 { border-color: color-mix(in srgb, #F6B94D 70%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-amberGlow) 70%, transparent); } } .border-black\/5 { border-color: color-mix(in srgb, #000 5%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-black) 5%, transparent); } } .border-black\/10 { border-color: color-mix(in srgb, #000 10%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-black) 10%, transparent); } } .border-black\/15 { border-color: color-mix(in srgb, #000 15%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-black) 15%, transparent); } } .border-emerald-500\/30 { border-color: color-mix(in srgb, #10b981 30%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-emerald-500) 30%, transparent); } } .border-white\/5 { border-color: color-mix(in srgb, #fff 5%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-white) 5%, transparent); } } .border-white\/10 { border-color: color-mix(in srgb, #fff 10%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-white) 10%, transparent); } } .border-white\/15 { border-color: color-mix(in srgb, #fff 15%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-white) 15%, transparent); } } .border-white\/20 { border-color: color-mix(in srgb, #fff 20%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-white) 20%, transparent); } } .border-white\/25 { border-color: color-mix(in srgb, #fff 25%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-white) 25%, transparent); } } .border-white\/50 { border-color: color-mix(in srgb, #fff 50%, transparent); @supports (color: color-mix(in lab, red, red)) { border-color: color-mix(in oklab, var(--color-white) 50%, transparent); } } .bg-\[\#0A0A0A\]\/98 { background-color: color-mix(in oklab, #0A0A0A 98%, transparent); } .bg-\[\#1A1A1A\] { background-color: #1A1A1A; } .bg-\[\#18140E\] { background-color: #18140E; } .bg-\[\#070707\] { background-color: #070707; } .bg-\[\#111111\] { background-color: #111111; } .bg-\[\#111111\]\/95 { background-color: color-mix(in oklab, #111111 95%, transparent); } .bg-\[\#121212\] { background-color: #121212; } .bg-\[\#141414\] { background-color: #141414; } .bg-\[\#F4F4F2\] { background-color: #F4F4F2; } .bg-\[\#F6B94D\]\/90 { background-color: color-mix(in oklab, #F6B94D 90%, transparent); } .bg-amberGlow { background-color: var(--color-amberGlow); } .bg-amberGlow\/10 { background-color: color-mix(in srgb, #F6B94D 10%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-amberGlow) 10%, transparent); } } .bg-amberGlow\/30 { background-color: color-mix(in srgb, #F6B94D 30%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-amberGlow) 30%, transparent); } } .bg-black\/5 { background-color: color-mix(in srgb, #000 5%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-black) 5%, transparent); } } .bg-black\/75 { background-color: color-mix(in srgb, #000 75%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-black) 75%, transparent); } } .bg-black\/80 { background-color: color-mix(in srgb, #000 80%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-black) 80%, transparent); } } .bg-emerald-400 { background-color: var(--color-emerald-400); } .bg-emerald-500\/15 { background-color: color-mix(in srgb, #10b981 15%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-emerald-500) 15%, transparent); } } .bg-obsidian { background-color: var(--color-obsidian); } .bg-offwhite { background-color: var(--color-offwhite); } .bg-offwhite\/85 { background-color: color-mix(in srgb, #F4F4F2 85%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-offwhite) 85%, transparent); } } .bg-white { background-color: var(--color-white); } .bg-white\/5 { background-color: color-mix(in srgb, #fff 5%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-white) 5%, transparent); } } .bg-white\/10 { background-color: color-mix(in srgb, #fff 10%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-white) 10%, transparent); } } .bg-white\/30 { background-color: color-mix(in srgb, #fff 30%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-white) 30%, transparent); } } .bg-white\/80 { background-color: color-mix(in srgb, #fff 80%, transparent); @supports (color: color-mix(in lab, red, red)) { background-color: color-mix(in oklab, var(--color-white) 80%, transparent); } } .bg-gradient-to-b { --tw-gradient-position: to bottom in oklab; background-image: linear-gradient(var(--tw-gradient-stops)); } .bg-gradient-to-br { --tw-gradient-position: to bottom right in oklab; background-image: linear-gradient(var(--tw-gradient-stops)); } .from-\[\#121212\] { --tw-gradient-from: #121212; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position)); } .from-\[\#FAF6EE\] { --tw-gradient-from: #FAF6EE; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position)); } .from-amberGlow { --tw-gradient-from: var(--color-amberGlow); --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position)); } .via-\[\#F9DFAC\] { --tw-gradient-via: #F9DFAC; --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--tw-gradient-via-stops); } .to-\[\#080808\] { --tw-gradient-to: #080808; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position)); } .to-\[\#EE9C32\] { --tw-gradient-to: #EE9C32; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position)); } .to-amberDeep { --tw-gradient-to: var(--color-amberDeep); --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position)); } .p-4 { padding: calc(var(--spacing) * 4); } .p-5 { padding: calc(var(--spacing) * 5); } .p-6 { padding: calc(var(--spacing) * 6); } .p-8 { padding: calc(var(--spacing) * 8); } .p-\[2px\] { padding: 2px; } .px-1 { padding-inline: var(--spacing); } .px-2 { padding-inline: calc(var(--spacing) * 2); } .px-2\.5 { padding-inline: calc(var(--spacing) * 2.5); } .px-3 { padding-inline: calc(var(--spacing) * 3); } .px-3\.5 { padding-inline: calc(var(--spacing) * 3.5); } .px-4 { padding-inline: calc(var(--spacing) * 4); } .px-5 { padding-inline: calc(var(--spacing) * 5); } .px-6 { padding-inline: calc(var(--spacing) * 6); } .py-0\.5 { padding-block: calc(var(--spacing) * 0.5); } .py-1 { padding-block: var(--spacing); } .py-1\.5 { padding-block: calc(var(--spacing) * 1.5); } .py-2 { padding-block: calc(var(--spacing) * 2); } .py-3 { padding-block: calc(var(--spacing) * 3); } .py-3\.5 { padding-block: calc(var(--spacing) * 3.5); } .py-4 { padding-block: calc(var(--spacing) * 4); } .py-8 { padding-block: calc(var(--spacing) * 8); } .py-16 { padding-block: calc(var(--spacing) * 16); } .py-20 { padding-block: calc(var(--spacing) * 20); } .pt-3 { padding-top: calc(var(--spacing) * 3); } .pt-4 { padding-top: calc(var(--spacing) * 4); } .pt-5 { padding-top: calc(var(--spacing) * 5); } .pt-6 { padding-top: calc(var(--spacing) * 6); } .pt-8 { padding-top: calc(var(--spacing) * 8); } .pt-12 { padding-top: calc(var(--spacing) * 12); } .pt-20 { padding-top: calc(var(--spacing) * 20); } .pr-2 { padding-right: calc(var(--spacing) * 2); } .pr-6 { padding-right: calc(var(--spacing) * 6); } .pb-3 { padding-bottom: calc(var(--spacing) * 3); } .pb-12 { padding-bottom: calc(var(--spacing) * 12); } .pb-16 { padding-bottom: calc(var(--spacing) * 16); } .text-center { text-align: center; } .font-mono { font-family: var(--font-mono); } .font-sans { font-family: var(--font-sans); } .text-2xl { font-size: var(--text-2xl); line-height: var(--tw-leading, var(--text-2xl--line-height)); } .text-3xl { font-size: var(--text-3xl); line-height: var(--tw-leading, var(--text-3xl--line-height)); } .text-base { font-size: var(--text-base); line-height: var(--tw-leading, var(--text-base--line-height)); } .text-sm { font-size: var(--text-sm); line-height: var(--tw-leading, var(--text-sm--line-height)); } .text-xl { font-size: var(--text-xl); line-height: var(--tw-leading, var(--text-xl--line-height)); } .text-xs { font-size: var(--text-xs); line-height: var(--tw-leading, var(--text-xs--line-height)); } .text-\[10px\] { font-size: 10px; } .text-\[11px\] { font-size: 11px; } .text-\[38px\] { font-size: 38px; } .leading-\[1\.1\] { --tw-leading: 1.1; line-height: 1.1; } .leading-\[1\.06\] { --tw-leading: 1.06; line-height: 1.06; } .leading-\[1\.12\] { --tw-leading: 1.12; line-height: 1.12; } .leading-relaxed { --tw-leading: var(--leading-relaxed); line-height: var(--leading-relaxed); } .leading-tight { --tw-leading: var(--leading-tight); line-height: var(--leading-tight); } .font-bold { --tw-font-weight: var(--font-weight-bold); font-weight: var(--font-weight-bold); } .font-medium { --tw-font-weight: var(--font-weight-medium); font-weight: var(--font-weight-medium); } .font-normal { --tw-font-weight: var(--font-weight-normal); font-weight: var(--font-weight-normal); } .font-semibold { --tw-font-weight: var(--font-weight-semibold); font-weight: var(--font-weight-semibold); } .tracking-\[-0\.03em\] { --tw-tracking: -0.03em; letter-spacing: -0.03em; } .tracking-\[-0\.025em\] { --tw-tracking: -0.025em; letter-spacing: -0.025em; } .tracking-\[0\.1em\] { --tw-tracking: 0.1em; letter-spacing: 0.1em; } .tracking-\[0\.2em\] { --tw-tracking: 0.2em; letter-spacing: 0.2em; } .tracking-\[0\.06em\] { --tw-tracking: 0.06em; letter-spacing: 0.06em; } .tracking-\[0\.18em\] { --tw-tracking: 0.18em; letter-spacing: 0.18em; } .tracking-\[0\.22em\] { --tw-tracking: 0.22em; letter-spacing: 0.22em; } .tracking-tight { --tw-tracking: var(--tracking-tight); letter-spacing: var(--tracking-tight); } .tracking-wider { --tw-tracking: var(--tracking-wider); letter-spacing: var(--tracking-wider); } .tracking-widest { --tw-tracking: var(--tracking-widest); letter-spacing: var(--tracking-widest); } .text-\[\#7A7A7A\] { color: #7A7A7A; } .text-\[\#111111\] { color: #111111; } .text-\[\#111111\]\/70 { color: color-mix(in oklab, #111111 70%, transparent); } .text-\[\#111111\]\/75 { color: color-mix(in oklab, #111111 75%, transparent); } .text-\[\#111111\]\/85 { color: color-mix(in oklab, #111111 85%, transparent); } .text-amberDeep { color: var(--color-amberDeep); } .text-amberGlow { color: var(--color-amberGlow); } .text-black { color: var(--color-black); } .text-emerald-300 { color: var(--color-emerald-300); } .text-emerald-400 { color: var(--color-emerald-400); } .text-mutedText { color: var(--color-mutedText); } .text-neutral-300 { color: var(--color-neutral-300); } .text-neutral-400 { color: var(--color-neutral-400); } .text-neutral-500 { color: var(--color-neutral-500); } .text-neutral-700 { color: var(--color-neutral-700); } .text-white { color: var(--color-white); } .uppercase { text-transform: uppercase; } .antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; } .opacity-65 { opacity: 65%; } .opacity-80 { opacity: 80%; } .shadow { --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); } .shadow-2xl { --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); } .shadow-lg { --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); } .shadow-sm { --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); } .shadow-amber-900\/15 { --tw-shadow-color: color-mix(in srgb, #78350f 15%, transparent); @supports (color: color-mix(in lab, red, red)) { --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-amber-900) 15%, transparent) var(--tw-shadow-alpha), transparent); } } .grayscale { --tw-grayscale: grayscale(100%); filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,); } .backdrop-blur { --tw-backdrop-blur: blur(8px); -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,); backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,); } .backdrop-blur-md { --tw-backdrop-blur: blur(var(--blur-md)); -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,); backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,); } .backdrop-blur-xl { --tw-backdrop-blur: blur(var(--blur-xl)); -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,); backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,); } .transition { transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); } .transition-all { transition-property: all; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); } .transition-opacity { transition-property: opacity; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); } .transition-transform { transition-property: transform, translate, scale, rotate; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); } .duration-300 { --tw-duration: 300ms; transition-duration: 300ms; } .duration-500 { --tw-duration: 500ms; transition-duration: 500ms; } .ease-in-out { --tw-ease: var(--ease-in-out); transition-timing-function: var(--ease-in-out); } .ease-out { --tw-ease: var(--ease-out); transition-timing-function: var(--ease-out); } .select-none { -webkit-user-select: none; user-select: none; } @media (hover: hover) { .group-hover\:scale-105:is(:where(.group):hover *) { --tw-scale-x: 105%; --tw-scale-y: 105%; --tw-scale-z: 105%; scale: var(--tw-scale-x) var(--tw-scale-y); } } .selection\:bg-amberGlow ::selection { background-color: var(--color-amberGlow); } .selection\:bg-amberGlow::selection { background-color: var(--color-amberGlow); } .selection\:text-black ::selection { color: var(--color-black); } .selection\:text-black::selection { color: var(--color-black); } @media (hover: hover) { .hover\:scale-\[1\.02\]:hover { scale: 1.02; } .hover\:border-amberGlow:hover { border-color: var(--color-amberGlow); } .hover\:border-black\/30:hover { border-color: color-mix(in srgb, #000 30%, transparent); } @supports (color: color-mix(in lab, red, red)) { .hover\:border-black\/30:hover { border-color: color-mix(in oklab, var(--color-black) 30%, transparent); } } .hover\:bg-amberDeep:hover { background-color: var(--color-amberDeep); } .hover\:bg-amberGlow:hover { background-color: var(--color-amberGlow); } .hover\:bg-black\/10:hover { background-color: color-mix(in srgb, #000 10%, transparent); } @supports (color: color-mix(in lab, red, red)) { .hover\:bg-black\/10:hover { background-color: color-mix(in oklab, var(--color-black) 10%, transparent); } } .hover\:bg-black\/80:hover { background-color: color-mix(in srgb, #000 80%, transparent); } @supports (color: color-mix(in lab, red, red)) { .hover\:bg-black\/80:hover { background-color: color-mix(in oklab, var(--color-black) 80%, transparent); } } .hover\:bg-black\/85:hover { background-color: color-mix(in srgb, #000 85%, transparent); } @supports (color: color-mix(in lab, red, red)) { .hover\:bg-black\/85:hover { background-color: color-mix(in oklab, var(--color-black) 85%, transparent); } } .hover\:bg-white:hover { background-color: var(--color-white); } .hover\:bg-white\/50:hover { background-color: color-mix(in srgb, #fff 50%, transparent); } @supports (color: color-mix(in lab, red, red)) { .hover\:bg-white\/50:hover { background-color: color-mix(in oklab, var(--color-white) 50%, transparent); } } .hover\:text-amberGlow:hover { color: var(--color-amberGlow); } .hover\:text-black:hover { color: var(--color-black); } .hover\:underline:hover { text-decoration-line: underline; } } .focus\:border-amberGlow:focus { border-color: var(--color-amberGlow); } .focus\:outline-none:focus { --tw-outline-style: none; outline-style: none; } .active\:scale-\[0\.98\]:active { scale: 0.98; } .active\:cursor-grabbing:active { cursor: grabbing; } @media (width >= 40rem) { .sm\:mt-6 { margin-top: calc(var(--spacing) * 6); } .sm\:mt-8 { margin-top: calc(var(--spacing) * 8); } .sm\:mt-10 { margin-top: calc(var(--spacing) * 10); } .sm\:mt-16 { margin-top: calc(var(--spacing) * 16); } .sm\:mb-10 { margin-bottom: calc(var(--spacing) * 10); } .sm\:mb-24 { margin-bottom: calc(var(--spacing) * 24); } .sm\:inline-block { display: inline-block; } .sm\:h-11 { height: calc(var(--spacing) * 11); } .sm\:h-20 { height: calc(var(--spacing) * 20); } .sm\:h-72 { height: calc(var(--spacing) * 72); } .sm\:h-\[62\%\] { height: 62%; } .sm\:h-\[440px\] { height: 440px; } .sm\:h-\[560px\] { height: 560px; } .sm\:min-h-\[680px\] { min-height: 680px; } .sm\:w-11 { width: calc(var(--spacing) * 11); } .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sm\:flex-row { flex-direction: row; } .sm\:items-center { align-items: center; } .sm\:gap-3 { gap: calc(var(--spacing) * 3); } .sm\:gap-6 { gap: calc(var(--spacing) * 6); } .sm\:gap-24 { gap: calc(var(--spacing) * 24); } .sm\:rounded-\[36px\] { border-radius: 36px; } .sm\:rounded-t-\[48px\] { border-top-left-radius: 48px; border-top-right-radius: 48px; } .sm\:border-t-0 { border-top-style: var(--tw-border-style); border-top-width: 0px; } .sm\:p-6 { padding: calc(var(--spacing) * 6); } .sm\:p-8 { padding: calc(var(--spacing) * 8); } .sm\:p-12 { padding: calc(var(--spacing) * 12); } .sm\:p-14 { padding: calc(var(--spacing) * 14); } .sm\:px-5 { padding-inline: calc(var(--spacing) * 5); } .sm\:px-6 { padding-inline: calc(var(--spacing) * 6); } .sm\:px-8 { padding-inline: calc(var(--spacing) * 8); } .sm\:py-2\.5 { padding-block: calc(var(--spacing) * 2.5); } .sm\:py-10 { padding-block: calc(var(--spacing) * 10); } .sm\:py-24 { padding-block: calc(var(--spacing) * 24); } .sm\:py-28 { padding-block: calc(var(--spacing) * 28); } .sm\:py-32 { padding-block: calc(var(--spacing) * 32); } .sm\:pt-0 { padding-top: 0px; } .sm\:pt-24 { padding-top: calc(var(--spacing) * 24); } .sm\:text-2xl { font-size: var(--text-2xl); line-height: var(--tw-leading, var(--text-2xl--line-height)); } .sm\:text-3xl { font-size: var(--text-3xl); line-height: var(--tw-leading, var(--text-3xl--line-height)); } .sm\:text-5xl { font-size: var(--text-5xl); line-height: var(--tw-leading, var(--text-5xl--line-height)); } .sm\:text-base { font-size: var(--text-base); line-height: var(--tw-leading, var(--text-base--line-height)); } .sm\:text-lg { font-size: var(--text-lg); line-height: var(--tw-leading, var(--text-lg--line-height)); } .sm\:text-sm { font-size: var(--text-sm); line-height: var(--tw-leading, var(--text-sm--line-height)); } .sm\:text-xl { font-size: var(--text-xl); line-height: var(--tw-leading, var(--text-xl--line-height)); } .sm\:text-xs { font-size: var(--text-xs); line-height: var(--tw-leading, var(--text-xs--line-height)); } .sm\:text-\[54px\] { font-size: 54px; } } @media (width >= 48rem) { .md\:col-span-2 { grid-column: span 2 / span 2; } .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .md\:border-t-0 { border-top-style: var(--tw-border-style); border-top-width: 0px; } .md\:border-l { border-left-style: var(--tw-border-style); border-left-width: 1px; } .md\:pt-0 { padding-top: 0px; } .md\:pl-12 { padding-left: calc(var(--spacing) * 12); } } @media (width >= 64rem) { .lg\:absolute { position: absolute; } .lg\:right-0 { right: 0px; } .lg\:bottom-0 { bottom: 0px; } .lg\:mt-0 { margin-top: 0px; } .lg\:h-\[540px\] { height: 540px; } .lg\:min-h-\[720px\] { min-height: 720px; } .lg\:w-\[62\%\] { width: 62%; } .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lg\:flex-row { flex-direction: row; } .lg\:items-center { align-items: center; } .lg\:justify-end { justify-content: flex-end; } .lg\:border-r { border-right-style: var(--tw-border-style); border-right-width: 1px; } .lg\:p-16 { padding: calc(var(--spacing) * 16); } .lg\:px-6 { padding-inline: calc(var(--spacing) * 6); } .lg\:px-8 { padding-inline: calc(var(--spacing) * 8); } .lg\:text-xl { font-size: var(--text-xl); line-height: var(--tw-leading, var(--text-xl--line-height)); } .lg\:text-\[54px\] { font-size: 54px; } .lg\:text-\[56px\] { font-size: 56px; } .lg\:text-\[64px\] { font-size: 64px; } } } @property --tw-rotate-x { syntax: "*"; inherits: false; } @property --tw-rotate-y { syntax: "*"; inherits: false; } @property --tw-rotate-z { syntax: "*"; inherits: false; } @property --tw-skew-x { syntax: "*"; inherits: false; } @property --tw-skew-y { syntax: "*"; inherits: false; } @property --tw-space-y-reverse { syntax: "*"; inherits: false; initial-value: 0; } @property --tw-border-style { syntax: "*"; inherits: false; initial-value: solid; } @property --tw-gradient-position { syntax: "*"; inherits: false; } @property --tw-gradient-from { syntax: "<color>"; inherits: false; initial-value: #0000; } @property --tw-gradient-via { syntax: "<color>"; inherits: false; initial-value: #0000; } @property --tw-gradient-to { syntax: "<color>"; inherits: false; initial-value: #0000; } @property --tw-gradient-stops { syntax: "*"; inherits: false; } @property --tw-gradient-via-stops { syntax: "*"; inherits: false; } @property --tw-gradient-from-position { syntax: "<length-percentage>"; inherits: false; initial-value: 0%; } @property --tw-gradient-via-position { syntax: "<length-percentage>"; inherits: false; initial-value: 50%; } @property --tw-gradient-to-position { syntax: "<length-percentage>"; inherits: false; initial-value: 100%; } @property --tw-leading { syntax: "*"; inherits: false; } @property --tw-font-weight { syntax: "*"; inherits: false; } @property --tw-tracking { syntax: "*"; inherits: false; } @property --tw-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; } @property --tw-shadow-color { syntax: "*"; inherits: false; } @property --tw-shadow-alpha { syntax: "<percentage>"; inherits: false; initial-value: 100%; } @property --tw-inset-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; } @property --tw-inset-shadow-color { syntax: "*"; inherits: false; } @property --tw-inset-shadow-alpha { syntax: "<percentage>"; inherits: false; initial-value: 100%; } @property --tw-ring-color { syntax: "*"; inherits: false; } @property --tw-ring-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; } @property --tw-inset-ring-color { syntax: "*"; inherits: false; } @property --tw-inset-ring-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; } @property --tw-ring-inset { syntax: "*"; inherits: false; } @property --tw-ring-offset-width { syntax: "<length>"; inherits: false; initial-value: 0px; } @property --tw-ring-offset-color { syntax: "*"; inherits: false; initial-value: #fff; } @property --tw-ring-offset-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; } @property --tw-blur { syntax: "*"; inherits: false; } @property --tw-brightness { syntax: "*"; inherits: false; } @property --tw-contrast { syntax: "*"; inherits: false; } @property --tw-grayscale { syntax: "*"; inherits: false; } @property --tw-hue-rotate { syntax: "*"; inherits: false; } @property --tw-invert { syntax: "*"; inherits: false; } @property --tw-opacity { syntax: "*"; inherits: false; } @property --tw-saturate { syntax: "*"; inherits: false; } @property --tw-sepia { syntax: "*"; inherits: false; } @property --tw-drop-shadow { syntax: "*"; inherits: false; } @property --tw-drop-shadow-color { syntax: "*"; inherits: false; } @property --tw-drop-shadow-alpha { syntax: "<percentage>"; inherits: false; initial-value: 100%; } @property --tw-drop-shadow-size { syntax: "*"; inherits: false; } @property --tw-backdrop-blur { syntax: "*"; inherits: false; } @property --tw-backdrop-brightness { syntax: "*"; inherits: false; } @property --tw-backdrop-contrast { syntax: "*"; inherits: false; } @property --tw-backdrop-grayscale { syntax: "*"; inherits: false; } @property --tw-backdrop-hue-rotate { syntax: "*"; inherits: false; } @property --tw-backdrop-invert { syntax: "*"; inherits: false; } @property --tw-backdrop-opacity { syntax: "*"; inherits: false; } @property --tw-backdrop-saturate { syntax: "*"; inherits: false; } @property --tw-backdrop-sepia { syntax: "*"; inherits: false; } @property --tw-duration { syntax: "*"; inherits: false; } @property --tw-ease { syntax: "*"; inherits: false; } @property --tw-scale-x { syntax: "*"; inherits: false; initial-value: 1; } @property --tw-scale-y { syntax: "*"; inherits: false; initial-value: 1; } @property --tw-scale-z { syntax: "*"; inherits: false; initial-value: 1; } @keyframes ping { 75%, 100% { transform: scale(2); opacity: 0; } } @keyframes pulse { 50% { opacity: 0.5; } } @keyframes marquee { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } } @layer properties { @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) { *, ::before, ::after, ::backdrop { --tw-rotate-x: initial; --tw-rotate-y: initial; --tw-rotate-z: initial; --tw-skew-x: initial; --tw-skew-y: initial; --tw-space-y-reverse: 0; --tw-border-style: solid; --tw-gradient-position: initial; --tw-gradient-from: #0000; --tw-gradient-via: #0000; --tw-gradient-to: #0000; --tw-gradient-stops: initial; --tw-gradient-via-stops: initial; --tw-gradient-from-position: 0%; --tw-gradient-via-position: 50%; --tw-gradient-to-position: 100%; --tw-leading: initial; --tw-font-weight: initial; --tw-tracking: initial; --tw-shadow: 0 0 #0000; --tw-shadow-color: initial; --tw-shadow-alpha: 100%; --tw-inset-shadow: 0 0 #0000; --tw-inset-shadow-color: initial; --tw-inset-shadow-alpha: 100%; --tw-ring-color: initial; --tw-ring-shadow: 0 0 #0000; --tw-inset-ring-color: initial; --tw-inset-ring-shadow: 0 0 #0000; --tw-ring-inset: initial; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-offset-shadow: 0 0 #0000; --tw-blur: initial; --tw-brightness: initial; --tw-contrast: initial; --tw-grayscale: initial; --tw-hue-rotate: initial; --tw-invert: initial; --tw-opacity: initial; --tw-saturate: initial; --tw-sepia: initial; --tw-drop-shadow: initial; --tw-drop-shadow-color: initial; --tw-drop-shadow-alpha: 100%; --tw-drop-shadow-size: initial; --tw-backdrop-blur: initial; --tw-backdrop-brightness: initial; --tw-backdrop-contrast: initial; --tw-backdrop-grayscale: initial; --tw-backdrop-hue-rotate: initial; --tw-backdrop-invert: initial; --tw-backdrop-opacity: initial; --tw-backdrop-saturate: initial; --tw-backdrop-sepia: initial; --tw-duration: initial; --tw-ease: initial; --tw-scale-x: 1; --tw-scale-y: 1; --tw-scale-z: 1; } } } 
+
+    :root {
+      --bg-light: #F4F4F2;
+      --bg-dark: #0A0A0A;
+      --amber-grad: linear-gradient(145deg, #F8CC74 0%, #EE9D33 48%, #D97714 100%);
+    }
+    * { box-sizing: border-box; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    body { background-color: var(--bg-light); color: #111111; font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; overflow-x: hidden; }
+
+    #preloader { position: fixed; inset: 0; z-index: 9999; background-color: #0E0E0B; display: flex; align-items: center; justify-content: center;
+      transition: background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.76, 0, 0.24, 1); }
+    #preloader.phase-light { background-color: #F4F4F2; }
+    #preloader.slide-up { transform: translateY(-100%); pointer-events: none; }
+    .loader-logo { opacity: 0; filter: blur(18px); transform: scale(0.65); transition: all 0.75s cubic-bezier(0.16, 1, 0.3, 1); }
+    .loader-logo.resolved { opacity: 1; filter: blur(0px); transform: scale(1); }
+    .loader-word { opacity: 0; letter-spacing: 0.22em; transform: translateY(6px); transition: all 0.55s cubic-bezier(0.16, 1, 0.3, 1); }
+    .loader-word.visible { opacity: 1; transform: translateY(0); }
+
+    .hero-amber-card { background: radial-gradient(circle at 72% 28%, #FCE3A6 0%, #F4B347 38%, #DC7F16 78%, #B55E08 100%); position: relative; overflow: hidden; }
+    .glass-facet-overlay { background: linear-gradient(135deg, rgba(255,255,255,0.32) 0%, rgba(255,255,255,0.08) 45%, rgba(255,210,130,0.22) 100%);
+      backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); border-top: 1.5px solid rgba(255,255,255,0.75); transition: transform 0.25s ease-out; }
+    .hex-pill { clip-path: polygon(10px 0%, calc(100% - 10px) 0%, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0% 50%); }
+
+    .reveal-up { opacity: 0; transform: translateY(28px); transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal-up.in-view { opacity: 1; transform: translateY(0); }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0A0A0A; }
+    ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #E68A1E; }
+
+    .map-polygon { fill: #0F0F0F; stroke: #262626; stroke-width: 1.5; transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1); cursor: pointer; }
+    .map-polygon:hover { fill: #1A140B; stroke: #B87424; }
+    .map-polygon.active { fill: url(#amberTileGrad); stroke: #FFD27D; stroke-width: 2.2; filter: drop-shadow(0 0 18px rgba(246,185,77,0.48)); }
+
+    .honeycomb-cell { transition: all 0.4s ease; }
+    .honeycomb-cell:hover, .honeycomb-cell.lit { fill: rgba(255,245,220,0.35); stroke: #FFFFFF; stroke-width: 2; }
+
+    /* Moving light effects on portrait */
+    .portrait-wrap { position: relative; height: 100%; aspect-ratio: 832 / 761; max-width: 100%;
+      -webkit-mask-image: radial-gradient(ellipse 54% 56% at 52% 50%, #000 52%, transparent 100%);
+              mask-image: radial-gradient(ellipse 54% 56% at 52% 50%, #000 52%, transparent 100%); }
+    .portrait-wrap img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .light-orb { position: absolute; border-radius: 50%; filter: blur(16px); mix-blend-mode: screen; will-change: transform; }
+    .orb-a { width: 46%; height: 46%; left: 10%; top: 8%; background: radial-gradient(circle, rgba(255,247,214,0.95) 0%, rgba(255,214,120,0.45) 45%, transparent 70%); animation: driftA 7s ease-in-out infinite; }
+    .orb-b { width: 38%; height: 38%; right: 6%; top: 30%; background: radial-gradient(circle, rgba(255,190,90,0.85) 0%, rgba(255,150,40,0.35) 50%, transparent 72%); animation: driftB 9s ease-in-out infinite; }
+    .orb-c { width: 30%; height: 30%; left: 40%; bottom: 6%; background: radial-gradient(circle, rgba(255,255,255,0.9) 0%, rgba(255,236,170,0.3) 55%, transparent 75%); animation: driftC 11s ease-in-out infinite; }
+    .light-beam { position: absolute; top: -10%; bottom: -10%; width: 22%; left: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent); mix-blend-mode: overlay; filter: blur(8px); animation: beamSweep 5.5s ease-in-out infinite; }
+    .rim-pulse { position: absolute; inset: 0; background: radial-gradient(circle at 78% 38%, rgba(255,226,150,0.55), transparent 38%); mix-blend-mode: soft-light; animation: rimPulse 3.6s ease-in-out infinite; }
+    .card-orb { position: absolute; z-index: 15; border-radius: 50%; filter: blur(30px); mix-blend-mode: soft-light; pointer-events: none; will-change: transform; }
+    @keyframes driftA { 0%,100% { transform: translate(-10%,-5%) scale(1); } 33% { transform: translate(110%,40%) scale(1.25); } 66% { transform: translate(40%,110%) scale(0.9); } }
+    @keyframes driftB { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-130%,60%) scale(1.3); } }
+    @keyframes driftC { 0%,100% { transform: translate(0,0) scale(1); } 40% { transform: translate(-90%,-120%) scale(1.2); } 75% { transform: translate(100%,-60%) scale(0.85); } }
+    @keyframes beamSweep { 0% { transform: translateX(-140%) skewX(-18deg); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(520%) skewX(-18deg); opacity: 0; } }
+    @keyframes rimPulse { 0%,100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes cardDrift1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(40vw,12vh); } }
+    @keyframes cardDrift2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-35vw,-10vh); } }
+    @media (max-width: 640px) { .card-orb { display: none; } .orb-c { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .light-orb, .light-beam, .rim-pulse, .card-orb { animation: none; } }
+
+    .gnode { transform-box: fill-box; transform-origin: center; transition: transform .3s; animation: nodeFloat 5s ease-in-out infinite; }
+    .gnode:nth-of-type(2n) { animation-delay: -2s; }
+    .gnode.active { transform: scale(1.25); }
+    .gnode.active polygon { fill: #3a2a0c; stroke: #FFE299; }
+    .gcenter { transform-box: fill-box; transform-origin: center; animation: nodeFloat 4s ease-in-out infinite; }
+    .gline { animation: dash 2s linear infinite; }
+    @keyframes nodeFloat { 0%,100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+    @keyframes dash { to { stroke-dashoffset: -28; } }
+    @media (max-width: 1023px) { .glass-facet-overlay { opacity: 0.3; } }
+  </style>
+</head>
+<body class="bg-offwhite text-[#111111] selection:bg-amberGlow selection:text-black">
+
+  <!-- PRELOADER -->
+  <div id="preloader" aria-hidden="true">
+    <div class="w-full max-w-4xl px-6 flex items-center justify-between">
+      <span id="loaderLeft" class="loader-word font-mono text-[11px] sm:text-xs tracking-[0.22em] text-[#111111] uppercase">PARTY</span>
+      <div id="loaderLogo" class="loader-logo flex items-center justify-center">
+        <svg width="78" height="58" viewBox="0 0 78 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="5" width="14" height="12" rx="3" fill="#111111"/>
+          <rect x="4" y="21" width="14" height="32" rx="3" fill="#111111"/>
+          <path d="M25 8C25 6.34315 26.3431 5 28 5H47.5C50.2 5 52.8 6.1 54.7 8.0L70.5 23.8C73.4 26.7 73.4 31.3 70.5 34.2L54.7 50.0C52.8 51.9 50.2 53 47.5 53H28C26.3431 53 25 51.6569 25 50V8Z" fill="#111111"/>
+        </svg>
+      </div>
+      <span id="loaderRight" class="loader-word font-mono text-[11px] sm:text-xs tracking-[0.22em] text-[#111111] uppercase">DJ</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="mainHeader" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-offwhite/85 backdrop-blur-md border-b border-black/5" style="padding-top: env(safe-area-inset-top, 0px);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <svg id="headerLogoSvg" class="w-8 h-6 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 78 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="5" width="14" height="12" rx="3" fill="currentColor"/>
+          <rect x="4" y="21" width="14" height="32" rx="3" fill="currentColor"/>
+          <path d="M25 8C25 6.34315 26.3431 5 28 5H47.5C50.2 5 52.8 6.1 54.7 8.0L70.5 23.8C73.4 26.7 73.4 31.3 70.5 34.2L54.7 50.0C52.8 51.9 50.2 53 47.5 53H28C26.3431 53 25 51.6569 25 50V8Z" fill="currentColor"/>
+        </svg>
+        <span class="font-bold tracking-[0.06em] text-sm sm:text-xl">UTSAV PANDE DJ</span>
+      </a>
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <button onclick="openContactModal()" id="headerContactBtn" class="px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#111111] text-white text-xs sm:text-sm font-medium hover:bg-amberDeep hover:text-black transition-all duration-300 shadow-sm cursor-pointer">DJ book karein</button>
+        <button onclick="toggleNavDrawer()" aria-label="Open menu" id="menuToggleBtn" class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white border border-black/10 flex flex-col items-center justify-center gap-1.5 hover:border-black/30 transition-all cursor-pointer">
+          <span class="w-4 h-[1.5px] bg-[#111111]"></span>
+          <span class="w-4 h-[1.5px] bg-[#111111]"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV DRAWER -->
+  <div id="navDrawer" class="fixed inset-0 z-50 bg-[#0A0A0A]/98 backdrop-blur-xl text-white hidden flex-col justify-between p-6 sm:p-12 transition-opacity duration-300 overflow-y-auto">
+    <div class="max-w-7xl w-full mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <svg class="w-8 h-6 text-amberGlow" viewBox="0 0 78 58" fill="none">
+          <rect x="4" y="5" width="14" height="12" rx="3" fill="currentColor"/>
+          <rect x="4" y="21" width="14" height="32" rx="3" fill="currentColor"/>
+          <path d="M25 8C25 6.34315 26.3431 5 28 5H47.5C50.2 5 52.8 6.1 54.7 8.0L70.5 23.8C73.4 26.7 73.4 31.3 70.5 34.2L54.7 50.0C52.8 51.9 50.2 53 47.5 53H28C26.3431 53 25 51.6569 25 50V8Z" fill="currentColor"/>
+        </svg>
+        <span class="font-bold tracking-[0.06em] text-xl">UTSAV PANDE DJ</span>
+      </div>
+      <button onclick="toggleNavDrawer()" class="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition cursor-pointer">✕</button>
+    </div>
+
+    <nav class="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 my-auto py-8">
+      <div class="flex flex-col gap-4 sm:gap-6">
+        <span class="font-mono text-xs uppercase tracking-[0.2em] text-amberGlow">Navigation</span>
+        <a href="#hero" onclick="toggleNavDrawer()" class="text-3xl sm:text-5xl font-medium hover:text-amberGlow transition">01 / Utsav Pande DJ</a>
+        <a href="#graph-section" onclick="toggleNavDrawer()" class="text-3xl sm:text-5xl font-medium hover:text-amberGlow transition">02 / Kahan bajata hoon</a>
+        <a href="#capabilities" onclick="toggleNavDrawer()" class="text-3xl sm:text-5xl font-medium hover:text-amberGlow transition">03 / Booking ke liye</a>
+        <a href="#coverage" onclick="toggleNavDrawer()" class="text-3xl sm:text-5xl font-medium hover:text-amberGlow transition">04 / Details bhariye</a>
+      </div>
+      <div class="flex flex-col justify-end border-t md:border-t-0 md:border-l border-white/10 pt-6 md:pt-0 md:pl-12">
+        <span class="font-mono text-xs uppercase tracking-[0.2em] text-neutral-400 mb-3">Booking</span>
+        <p class="text-neutral-300 text-sm sm:text-base max-w-md mb-6">Shaadi, birthday, club night ya office event, har mauke ke hisaab se music aur sound ka poora intezaam.</p>
+        <div class="flex flex-wrap gap-3">
+          <button onclick="toggleNavDrawer(); openApiModal();" class="px-5 py-3 rounded-full bg-white text-black text-sm font-medium hover:bg-amberGlow transition cursor-pointer">DJ book karein ↗</button>
+          <button onclick="toggleNavDrawer(); openContactModal();" class="px-5 py-3 rounded-full border border-white/25 text-white text-sm font-medium hover:border-amberGlow transition cursor-pointer">Request bhejein</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="max-w-7xl w-full mx-auto flex flex-wrap items-center justify-between text-xs font-mono text-neutral-400 border-t border-white/10 pt-4">
+      <span>UTSAV PANDE DJ</span>
+      <span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> NON-STOP BEATS</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="pt-20 sm:pt-24 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div id="heroCard" class="hero-amber-card rounded-[28px] sm:rounded-[36px] min-h-[620px] sm:min-h-[680px] lg:min-h-[720px] flex flex-col justify-between p-6 sm:p-12 lg:p-16 shadow-2xl shadow-amber-900/15">
+
+        <div class="relative z-20 max-w-2xl">
+          <h1 class="text-[38px] sm:text-[54px] lg:text-[64px] font-medium leading-[1.06] tracking-[-0.03em] text-[#111111]">Party ki jaan, music ka toofan</h1>
+          <p class="mt-5 sm:mt-6 text-base sm:text-lg lg:text-xl text-[#111111]/85 max-w-lg leading-relaxed font-normal">Main Utsav Pande, aapki party ka DJ.</p>
+          <div class="mt-7 sm:mt-8 flex flex-wrap items-center gap-3">
+            <button onclick="openContactModal()" class="px-6 py-3.5 rounded-full bg-[#111111] text-white text-sm font-medium hover:bg-black/80 hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg cursor-pointer">DJ book karein</button>
+            <a href="#graph-section" class="px-5 py-3.5 rounded-full bg-white/30 backdrop-blur-md border border-white/50 text-[#111111] text-sm font-medium hover:bg-white/50 transition-all">Kahan bajata hoon ↓</a>
+          </div>
+        </div>
+
+        <div class="relative z-10 mt-8 lg:mt-0 lg:absolute lg:right-0 lg:bottom-0 w-full lg:w-[62%] h-[360px] sm:h-[440px] lg:h-[540px] flex items-end justify-center lg:justify-end pointer-events-none select-none">
+          <div class="portrait-wrap">
+            <img src="data:image/jpeg;base64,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" alt="Utsav Pande DJ portrait with headphones" />
+<svg class="absolute inset-0 w-full h-full" viewBox="0 0 832 761" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="hpBand" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4a4a4a"/><stop offset="55%" stop-color="#171717"/><stop offset="100%" stop-color="#050505"/></linearGradient>
+                <radialGradient id="hpCup" cx="0.35" cy="0.3" r="0.9"><stop offset="0%" stop-color="#5a5a5a"/><stop offset="45%" stop-color="#1c1c1c"/><stop offset="100%" stop-color="#050505"/></radialGradient>
+                <linearGradient id="hpRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE29A"/><stop offset="100%" stop-color="#C9731A"/></linearGradient>
+              </defs>
+              <path d="M376 330 C 338 238, 304 108, 392 80 C 438 66, 478 88, 494 126" stroke="#000" stroke-opacity="0.35" stroke-width="22" stroke-linecap="round" transform="translate(4 6)"/>
+              <path d="M376 330 C 338 238, 304 108, 392 80 C 438 66, 478 88, 494 126" stroke="url(#hpBand)" stroke-width="16" stroke-linecap="round"/>
+              <path d="M371 322 C 334 236, 302 114, 389 74 C 436 60, 474 82, 489 118" stroke="#F6B94D" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="364" y="312" width="24" height="26" rx="8" fill="#101010" stroke="url(#hpRim)" stroke-width="2"/>
+              <g transform="translate(372 374) rotate(6)">
+                <rect x="-42" y="-58" width="84" height="116" rx="38" fill="#000" opacity="0.35" transform="translate(5 7)"/>
+                <rect x="-42" y="-58" width="84" height="116" rx="38" fill="url(#hpCup)" stroke="url(#hpRim)" stroke-width="3.5"/>
+                <rect x="-28" y="-43" width="56" height="86" rx="27" fill="#0b0b0b" stroke="#F6B94D" stroke-opacity="0.55" stroke-width="1.5"/>
+                <circle cx="0" cy="0" r="9" fill="url(#hpRim)"/>
+                <path d="M-32 -36 C -20 -52, 10 -54, 28 -40" stroke="#fff" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+              </g>
+            </svg>
+
+            <div class="rim-pulse"></div>
+            <div class="light-orb orb-a"></div>
+            <div class="light-orb orb-b"></div>
+            <div class="light-orb orb-c"></div>
+            <div class="light-beam"></div>
+          </div>
+        </div>
+
+        <div class="card-orb" style="width:340px;height:340px;left:-6%;top:8%;background:radial-gradient(circle,rgba(255,244,205,0.9),transparent 70%);animation:cardDrift1 12s ease-in-out infinite;"></div>
+        <div class="card-orb" style="width:300px;height:300px;right:-4%;bottom:4%;background:radial-gradient(circle,rgba(255,170,60,0.9),transparent 70%);animation:cardDrift2 14s ease-in-out infinite;"></div>
+
+        <div id="diagonalGlassLayer" class="glass-facet-overlay absolute inset-x-[-15%] bottom-[-12%] h-[58%] sm:h-[62%] -rotate-[24deg] origin-bottom-right z-20 pointer-events-none"></div>
+
+        <div class="relative z-30 flex items-center justify-between pt-8">
+          <div class="flex items-center gap-2 sm:gap-3">
+            <span id="badgeLeft" class="hex-pill bg-[#F6B94D]/90 backdrop-blur-md border border-[#111111]/40 px-4 py-1.5 font-mono text-[11px] sm:text-xs font-semibold tracking-wider text-[#111111] shadow-sm transition-all duration-300">SHAADI</span>
+            <span class="hidden sm:inline-block font-mono text-[11px] text-[#111111]/70 tracking-wider">NON-STOP BEATS</span>
+          </div>
+          <div class="flex items-center gap-2 sm:gap-3">
+            <span id="badgeRight" class="hex-pill bg-[#F6B94D]/90 backdrop-blur-md border border-[#111111]/40 px-4 py-1.5 font-mono text-[11px] sm:text-xs font-semibold tracking-wider text-[#111111] shadow-sm transition-all duration-300">SANGEET</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KAHAN BAJATA HOON + METRICS -->
+    <section class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="text-center mb-8 sm:mb-10 reveal-up">
+        <span class="font-mono text-[11px] sm:text-xs tracking-[0.22em] text-mutedText uppercase">TRUSTED BY</span>
+      </div>
+
+      <div class="relative overflow-hidden py-4 border-y border-black/5 mb-16 sm:mb-24">
+        <div class="flex w-max animate-marquee items-center gap-14 sm:gap-24 opacity-80">
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">SHAADI &amp; SANGEET</span>
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">BIRTHDAY PARTY</span>
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">CLUB &amp; NIGHT PARTY</span>
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">CORPORATE EVENT</span>
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">SHAADI &amp; SANGEET</span>
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">BIRTHDAY PARTY</span>
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">CLUB &amp; NIGHT PARTY</span>
+          <span class="font-sans font-bold text-xl sm:text-2xl tracking-[0.1em] text-[#111111]">CORPORATE EVENT</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0 border-t border-black/15">
+        <div class="py-8 sm:py-10 pr-6 border-b border-black/15 lg:border-r lg:px-6 reveal-up">
+          <div class="text-2xl sm:text-3xl font-medium tracking-tight text-[#111111]">Shaadi &amp; Sangeet</div>
+          <p class="mt-2 text-base sm:text-lg text-mutedText">Baraat se reception tak</p>
+        </div>
+        <div class="py-8 sm:py-10 pr-6 border-b border-black/15 lg:border-r lg:px-6 reveal-up" style="transition-delay: 80ms;">
+          <div class="text-2xl sm:text-3xl font-medium tracking-tight text-[#111111]">Birthday Party</div>
+          <p class="mt-2 text-base sm:text-lg text-mutedText">Har umar ke liye playlist</p>
+        </div>
+        <div class="py-8 sm:py-10 pr-6 border-b border-black/15 lg:border-r lg:px-6 reveal-up" style="transition-delay: 160ms;">
+          <div class="text-2xl sm:text-3xl font-medium tracking-tight text-[#111111]">Club &amp; Night Party</div>
+          <p class="mt-2 text-base sm:text-lg text-mutedText">Non-stop beats</p>
+        </div>
+        <div class="py-8 sm:py-10 pr-6 border-b border-black/15 lg:px-6 reveal-up" style="transition-delay: 240ms;">
+          <div class="text-2xl sm:text-3xl font-medium tracking-tight text-[#111111]">Corporate Event</div>
+          <p class="mt-2 text-base sm:text-lg text-mutedText">Launch, annual day, get-together</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D GRAPH -->
+    <section id="graph-section" class="bg-obsidian text-white py-20 sm:py-32 rounded-t-[32px] sm:rounded-t-[48px] relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="max-w-4xl reveal-up">
+          <h2 class="text-3xl sm:text-5xl lg:text-[54px] font-medium leading-[1.12] tracking-[-0.025em]">
+            <span class="text-white">Utsav Pande DJ.</span>
+            <span class="text-[#7A7A7A]"> Shaadi, birthday, club night ya office event, har mauke ke hisaab se music aur sound ka poora intezaam karta hoon, taaki sab naachte rahein.</span>
+          </h2>
+          <div class="mt-8 sm:mt-10 flex flex-wrap items-center gap-4">
+            <button onclick="openApiModal()" class="px-6 py-3.5 rounded-full bg-white text-[#111111] text-sm font-medium hover:bg-amberGlow transition-all inline-flex items-center gap-2 cursor-pointer">DJ book karein <span class="text-base">↗</span></button>
+            <span class="font-mono text-xs text-neutral-400">KISI BHI NODE PAR TAP KAREIN</span>
+          </div>
+        </div>
+
+        <div class="mt-12 sm:mt-16 relative rounded-[28px] border border-white/10 bg-gradient-to-b from-[#121212] to-[#080808] overflow-hidden shadow-2xl">
+          <div id="threeGraphContainer" class="w-full h-[460px] sm:h-[560px] relative"></div>
+
+          <div class="absolute top-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+            <div class="pointer-events-auto flex items-center gap-2 bg-black/75 backdrop-blur-md border border-amberGlow/40 px-3.5 py-2 rounded-full">
+              <span class="w-2.5 h-2.5 rounded-full bg-amberGlow animate-ping"></span>
+              <span class="font-mono text-[11px] text-amberGlow uppercase tracking-wider">UTSAV PANDE DJ</span>
+            </div>
+            <div class="pointer-events-auto flex flex-wrap gap-1.5" id="graphNodeButtons"></div>
+          </div>
+
+          <div id="nodeInspectorCard" class="p-5 sm:p-6 bg-[#111111]/95 backdrop-blur-xl border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amberGlow to-amberDeep p-[2px] shrink-0">
+                <div class="w-full h-full bg-[#18140E] rounded-[10px] flex items-center justify-center font-mono text-[10px] font-bold text-amberGlow" id="inspectorTag">SHAADI</div>
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <h3 id="inspectorTitle" class="text-base sm:text-lg font-medium text-white">Shaadi &amp; Sangeet</h3>
+                  <span id="inspectorConfidence" class="font-mono text-[11px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">LIVE</span>
+                </div>
+                <p id="inspectorDesc" class="text-xs sm:text-sm text-neutral-400 mt-0.5">Baraat se reception tak</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-6 font-mono text-xs text-neutral-300 border-t sm:border-t-0 pt-3 sm:pt-0 border-white/10">
+              <div>
+                <div class="text-[10px] text-neutral-500 uppercase">DJ</div>
+                <div id="inspectorSource" class="text-amberGlow">UTSAV PANDE</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-neutral-500 uppercase">YEAR</div>
+                <div id="inspectorDate">2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section id="capabilities" class="bg-obsidian text-white py-16 sm:py-28 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="max-w-3xl reveal-up">
+          <h2 class="text-3xl sm:text-5xl lg:text-[54px] font-medium leading-[1.1] tracking-[-0.025em]">
+            <span class="text-white">Kahan bajata hoon.</span>
+            <span class="text-[#7A7A7A]"> Har mauke ke hisaab se music aur sound.</span>
+          </h2>
+          <div class="mt-7">
+            <button onclick="openApiModal()" class="px-6 py-3.5 rounded-full bg-white text-[#111111] text-sm font-medium hover:bg-amberGlow transition-all cursor-pointer">Request bhejein</button>
+          </div>
+        </div>
+
+        <div class="mt-14 sm:mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+          <!-- 1 -->
+          <div class="flex flex-col reveal-up">
+            <div class="h-64 sm:h-72 rounded-[24px] hero-amber-card p-4 flex items-center justify-center relative overflow-hidden group cursor-pointer" id="honeycombCard">
+              <svg class="w-full h-full" viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="rgba(255,255,255,0.45)" stroke-width="1.5" fill="rgba(255,255,255,0.06)">
+                  <polygon class="honeycomb-cell" points="70,25 115,25 137,63 115,101 70,101 48,63"/>
+                  <polygon class="honeycomb-cell lit" points="160,25 205,25 227,63 205,101 160,101 138,63"/>
+                  <polygon class="honeycomb-cell" points="250,25 295,25 317,63 295,101 250,101 228,63"/>
+                  <polygon class="honeycomb-cell" points="25,101 70,101 92,139 70,177 25,177 3,139"/>
+                  <polygon class="honeycomb-cell lit" points="115,101 160,101 182,139 160,177 115,177 93,139"/>
+                  <polygon class="honeycomb-cell" points="205,101 250,101 272,139 250,177 205,177 183,139"/>
+                  <polygon class="honeycomb-cell" points="295,101 340,101 362,139 340,177 295,177 273,139"/>
+                </g>
+                <circle id="honeycombPulse" cx="182" cy="101" r="5" fill="#FFFFFF">
+                  <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+                </circle>
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl sm:text-2xl font-medium text-white">Shaadi &amp; Sangeet</h3>
+            <p class="mt-2.5 text-sm sm:text-base text-neutral-400 leading-relaxed">Baraat se reception tak</p>
+          </div>
+
+          <!-- 2 -->
+          <div class="flex flex-col reveal-up" style="transition-delay: 100ms;">
+            <div class="h-64 sm:h-72 rounded-[24px] bg-[#141414] border border-white/10 p-5 flex flex-col justify-between relative overflow-hidden">
+              <div class="bg-[#F4F4F2] text-[#111111] rounded-2xl p-4 shadow-lg">
+                <div class="flex items-center justify-between gap-2 pb-3 border-b border-black/10">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-amberGlow/30 border border-amberDeep flex items-center justify-center font-bold text-sm text-[#111111]">UP</div>
+                    <div>
+                      <div class="font-semibold text-sm leading-tight">Utsav Pande</div>
+                      <div id="aminaStatus" class="font-mono text-[10px] text-amberDeep uppercase tracking-wider mt-0.5">PARTY KI JAAN</div>
+                    </div>
+                  </div>
+                  <button onclick="cycleAminaData()" title="Agle details" class="font-mono text-[10px] bg-black/5 hover:bg-black/10 px-2.5 py-1 rounded-full text-neutral-700 transition cursor-pointer">
+                    <span id="aminaCounter">1 / 3</span> ↻
+                  </button>
+                </div>
+                <div class="mt-3 space-y-2.5 text-xs">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2 font-mono text-[#111111]">
+                      <span class="w-5 h-5 rounded bg-black/5 flex items-center justify-center text-[10px]">📱</span>
+                      <span id="aminaPhone">Naam</span>
+                    </div>
+                    <span class="font-mono text-[10px] text-mutedText uppercase">✓</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2 text-[#111111] truncate pr-2">
+                      <span class="w-5 h-5 rounded bg-black/5 flex items-center justify-center text-[10px]">⌂</span>
+                      <span id="aminaAddress" class="truncate">Phone number</span>
+                    </div>
+                    <span class="font-mono text-[10px] text-mutedText uppercase shrink-0">✓</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center justify-between px-1 font-mono text-[11px] text-neutral-400">
+                <span>REQUEST BHEJEIN</span>
+                <span class="text-emerald-400">● LIVE</span>
+              </div>
+            </div>
+            <h3 class="mt-6 text-xl sm:text-2xl font-medium text-white">DJ book karein</h3>
+            <p class="mt-2.5 text-sm sm:text-base text-neutral-400 leading-relaxed">Utsav jald hi aapko phone ya email par contact karenge.</p>
+          </div>
+
+          <!-- 3 -->
+          <div class="flex flex-col reveal-up" style="transition-delay: 200ms;">
+            <div class="h-64 sm:h-72 rounded-[24px] bg-gradient-to-b from-[#FAF6EE] via-[#F9DFAC] to-[#EE9C32] p-5 flex flex-col items-center justify-center relative overflow-hidden group cursor-pointer" onclick="triggerMatchPulse()">
+              <svg id="matchRingsSvg" class="w-64 h-40 transition-transform duration-500 group-hover:scale-105" viewBox="0 0 280 160" fill="none">
+                <polygon id="leftHexRing" points="45,45 145,45 170,80 145,115 45,115 20,80" stroke="#FFFFFF" stroke-width="2.5" fill="rgba(255,255,255,0.22)"/>
+                <polygon id="rightHexRing" points="135,45 235,45 260,80 235,115 135,115 110,80" stroke="#FFFFFF" stroke-width="2.5" fill="rgba(255,255,255,0.22)"/>
+              </svg>
+              <div class="mt-1 px-3.5 py-1 rounded-full bg-black/80 text-white font-mono text-[11px] tracking-wider shadow">
+                <span id="matchScoreText" class="text-amberGlow">NON-STOP BEATS</span>
+              </div>
+            </div>
+            <h3 class="mt-6 text-xl sm:text-2xl font-medium text-white">Club &amp; Night Party</h3>
+            <p class="mt-2.5 text-sm sm:text-base text-neutral-400 leading-relaxed">Non-stop beats</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COVERAGE -->
+    <section id="coverage" class="bg-obsidian text-white py-20 sm:py-32 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal-up">
+          <h2 class="text-3xl sm:text-5xl lg:text-[56px] font-medium leading-[1.1] tracking-[-0.025em]">
+            <span class="text-white">Booking ke liye details bhariye.</span>
+            <span class="text-[#7A7A7A]"> Naam, phone number, email, event ki date.</span>
+          </h2>
+          <div class="mt-8">
+            <button onclick="openContactModal()" class="px-6 py-3.5 rounded-full bg-white text-[#111111] text-sm font-medium hover:bg-amberGlow transition-all cursor-pointer">Request bhejein</button>
+          </div>
+        </div>
+
+        <div class="mt-14 sm:mt-16 max-w-4xl mx-auto reveal-up">
+          <div class="relative rounded-[28px] bg-[#070707] border border-white/10 p-4 sm:p-8 shadow-2xl">
+            <svg id="coverageMapSvg" class="w-full h-auto max-h-[380px]" viewBox="0 0 760 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="amberTileGrad" cx="50%" cy="50%" r="65%">
+                  <stop offset="0%" stop-color="#221709"/><stop offset="68%" stop-color="#3D260A"/><stop offset="100%" stop-color="#E68A1E"/>
+                </radialGradient>
+              </defs>
+              <polygon data-country="SHAADI" class="map-polygon" points="45,45 175,35 205,115 155,165 55,155 30,95"/>
+              <polygon data-country="SHAADI" class="map-polygon" points="55,172 162,182 210,245 170,320 68,310 38,240"/>
+              <polygon data-country="BIRTHDAY" class="map-polygon" points="225,130 320,120 345,195 295,245 220,235 205,175"/>
+              <polygon data-country="BIRTHDAY" class="map-polygon" points="222,250 305,258 325,318 245,325 212,288"/>
+              <polygon data-country="CLUB" class="map-polygon active" points="338,118 455,112 480,192 452,262 348,268 328,192"/>
+              <polygon data-country="CLUB" class="map-polygon active" points="472,114 512,118 518,162 486,174"/>
+              <polygon data-country="CLUB" class="map-polygon" points="535,105 630,98 652,185 605,255 538,242 522,170"/>
+              <polygon data-country="CORPORATE" class="map-polygon" points="532,268 638,262 662,315 552,325"/>
+              <polygon data-country="CORPORATE" class="map-polygon" points="668,125 730,118 742,205 692,235 662,185"/>
+            </svg>
+
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 pt-5 border-t border-white/10">
+              <div class="flex flex-wrap items-center justify-center gap-3">
+                <span id="activeCountryPill" class="hex-pill border border-amberGlow/70 bg-amberGlow/10 px-5 py-1.5 font-mono text-xs sm:text-sm tracking-[0.18em] text-amberGlow uppercase">CLUB</span>
+                <span id="countryRegionLabel" class="font-mono text-xs text-neutral-400">NON-STOP BEATS</span>
+              </div>
+              <div class="flex flex-wrap justify-center items-center gap-x-6 gap-y-1 font-mono text-xs">
+                <div><span class="text-neutral-500">EVENT: </span><span id="countryCoverageStat" class="text-white font-semibold">CLUB &amp; NIGHT PARTY</span></div>
+                <div><span class="text-neutral-500">DJ: </span><span id="countryLatencyStat" class="text-amberGlow font-semibold">UTSAV PANDE</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-2" id="countryButtons"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA + FOOTER -->
+    <section class="bg-obsidian text-white pt-8 pb-16 px-4 sm:px-8" style="padding-bottom: calc(4rem + env(safe-area-inset-bottom, 0px));">
+      <div class="max-w-7xl mx-auto">
+        <div class="hero-amber-card rounded-[28px] sm:rounded-[36px] p-8 sm:p-14 lg:p-16 text-[#111111] flex flex-col lg:flex-row lg:items-center justify-between gap-8 reveal-up">
+          <div class="max-w-2xl">
+            <span class="font-mono text-xs uppercase tracking-[0.2em] text-[#111111]/75">BOOKING</span>
+            <h2 class="mt-3 text-3xl sm:text-5xl font-medium tracking-[-0.025em] leading-[1.1]">Taaki sab naachte rahein.</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <button onclick="openApiModal()" class="px-6 py-3.5 rounded-full bg-[#111111] text-white text-sm font-medium hover:bg-black/85 transition cursor-pointer">DJ book karein</button>
+            <button onclick="openContactModal()" class="px-6 py-3.5 rounded-full bg-white/80 backdrop-blur text-[#111111] text-sm font-medium hover:bg-white transition cursor-pointer">Request bhejein</button>
+          </div>
+        </div>
+
+        <footer class="mt-16 pt-12 border-t border-white/10">
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12">
+            <div class="md:col-span-2">
+              <div class="flex items-center gap-2.5">
+                <svg class="w-8 h-6 text-white" viewBox="0 0 78 58" fill="none">
+                  <rect x="4" y="5" width="14" height="12" rx="3" fill="currentColor"/>
+                  <rect x="4" y="21" width="14" height="32" rx="3" fill="currentColor"/>
+                  <path d="M25 8C25 6.34315 26.3431 5 28 5H47.5C50.2 5 52.8 6.1 54.7 8.0L70.5 23.8C73.4 26.7 73.4 31.3 70.5 34.2L54.7 50.0C52.8 51.9 50.2 53 47.5 53H28C26.3431 53 25 51.6569 25 50V8Z" fill="currentColor"/>
+                </svg>
+                <span class="font-bold tracking-[0.06em] text-xl">UTSAV PANDE DJ</span>
+              </div>
+              <p class="mt-4 text-sm text-neutral-400 max-w-sm leading-relaxed">Party ki jaan, music ka toofan. Main Utsav Pande, aapki party ka DJ.</p>
+              <div class="mt-6 inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 font-mono text-[11px] text-neutral-300">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                NON-STOP BEATS
+              </div>
+            </div>
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-widest text-neutral-400 mb-4">Kahan bajata hoon</h4>
+              <ul class="space-y-2.5 text-sm text-neutral-300">
+                <li><a href="#graph-section" class="hover:text-amberGlow transition">Shaadi &amp; Sangeet</a></li>
+                <li><a href="#capabilities" class="hover:text-amberGlow transition">Birthday Party</a></li>
+                <li><a href="#capabilities" class="hover:text-amberGlow transition">Club &amp; Night Party</a></li>
+                <li><a href="#coverage" class="hover:text-amberGlow transition">Corporate Event</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-widest text-neutral-400 mb-4">Booking</h4>
+              <ul class="space-y-2.5 text-sm text-neutral-300">
+                <li><button onclick="openApiModal()" class="hover:text-amberGlow transition cursor-pointer">DJ book karein</button></li>
+                <li><button onclick="openContactModal()" class="hover:text-amberGlow transition cursor-pointer">Request bhejein</button></li>
+                <li><button onclick="openContactModal()" class="hover:text-amberGlow transition cursor-pointer">Kuch aur batana hai?</button></li>
+                <li><button onclick="replayPreloader()" class="text-amberGlow hover:underline font-mono text-xs mt-1 cursor-pointer">↻ Replay Intro</button></li>
+              </ul>
+            </div>
+          </div>
+          <div class="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500 font-mono">
+            <span>© 2026 UTSAV PANDE DJ</span>
+            <span>PARTY KI JAAN, MUSIC KA TOOFAN</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT MODAL -->
+  <div id="contactModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="bg-[#121212] border border-white/15 text-white rounded-[28px] max-w-lg w-full p-6 sm:p-8 relative shadow-2xl max-h-full overflow-y-auto">
+      <button onclick="closeContactModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white hover:text-black flex items-center justify-center text-sm transition cursor-pointer">✕</button>
+      <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-amberGlow">UTSAV PANDE DJ</span>
+      <h3 class="mt-2 text-2xl sm:text-3xl font-medium">Booking ke liye details bhariye</h3>
+
+      <form id="contactForm" onsubmit="handleContactSubmit(event)" class="mt-6 space-y-4">
+        <div>
+          <label class="block font-mono text-[11px] uppercase text-neutral-400 mb-1.5">Naam</label>
+          <input id="contactName" name="name" required autocomplete="name" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white text-sm focus:outline-none focus:border-amberGlow"/>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-mono text-[11px] uppercase text-neutral-400 mb-1.5">Gender</label>
+            <select name="gender" required class="w-full px-4 py-3 rounded-xl bg-[#1A1A1A] border border-white/15 text-white text-sm focus:outline-none focus:border-amberGlow">
+              <option value="">Chuniye</option>
+              <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] uppercase text-neutral-400 mb-1.5">Phone number</label>
+            <input name="phone" type="tel" inputmode="tel" required pattern="[0-9+ ]{10,15}" autocomplete="tel" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white text-sm focus:outline-none focus:border-amberGlow"/>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-mono text-[11px] uppercase text-neutral-400 mb-1.5">Email</label>
+            <input name="email" type="email" required autocomplete="email" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white text-sm focus:outline-none focus:border-amberGlow"/>
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] uppercase text-neutral-400 mb-1.5">Event ki date</label>
+            <input name="date" type="date" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white text-sm focus:outline-none focus:border-amberGlow"/>
+          </div>
+        </div>
+        <div>
+          <label class="block font-mono text-[11px] uppercase text-neutral-400 mb-1.5">Kuch aur batana hai?</label>
+          <textarea name="msg" rows="3" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white text-sm focus:outline-none focus:border-amberGlow"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3.5 rounded-full bg-amberGlow text-black font-semibold text-sm hover:bg-amberDeep transition cursor-pointer">Request bhejein</button>
+      </form>
+      <div id="contactSuccess" class="hidden mt-6 p-4 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-sm"></div>
+    </div>
+  </div>
+
+  
+<script>
+    /* 1. PRELOADER */
+    function runPreloader() {
+      const preloader = document.getElementById('preloader');
+      const leftWord = document.getElementById('loaderLeft');
+      const rightWord = document.getElementById('loaderRight');
+      const logo = document.getElementById('loaderLogo');
+
+      preloader.classList.remove('slide-up', 'phase-light');
+      leftWord.classList.remove('visible');
+      rightWord.classList.remove('visible');
+      logo.classList.remove('resolved');
+
+      setTimeout(() => { preloader.classList.add('phase-light'); leftWord.classList.add('visible'); }, 280);
+      setTimeout(() => { logo.classList.add('resolved'); rightWord.classList.add('visible'); }, 750);
+      setTimeout(() => { preloader.classList.add('slide-up'); }, 1950);
+    }
+    function replayPreloader() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      runPreloader();
+    }
+
+    /* 2. HERO EFFECTS */
+    function initHeroEffects() {
+      const heroCard = document.getElementById('heroCard');
+      const glassLayer = document.getElementById('diagonalGlassLayer');
+      const badgeLeft = document.getElementById('badgeLeft');
+      const badgeRight = document.getElementById('badgeRight');
+
+      heroCard.addEventListener('mousemove', (e) => {
+        const rect = heroCard.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        glassLayer.style.transform = `rotate(${-24 + x * 3}deg) translate(${x * 18}px, ${y * 14}px)`;
+      });
+
+      const leftTags = ['SHAADI', 'BIRTHDAY', 'CLUB'];
+      const rightTags = ['SANGEET', 'PARTY', 'CORPORATE'];
+      let idx = 0;
+      setInterval(() => {
+        idx = (idx + 1) % leftTags.length;
+        badgeLeft.textContent = leftTags[idx];
+        badgeRight.textContent = rightTags[idx];
+      }, 2600);
+
+    }
+
+    /* 3. THREE.JS GRAPH */
+    const graphAttributes = [
+      { tag: 'SHAADI', title: 'Shaadi & Sangeet', confidence: 'LIVE', desc: 'Baraat se reception tak', source: 'UTSAV PANDE', pos: [2.6, 1.1, 0.6] },
+      { tag: 'BDAY', title: 'Birthday Party', confidence: 'LIVE', desc: 'Har umar ke liye playlist', source: 'UTSAV PANDE', pos: [-2.7, 1.0, 0.8] },
+      { tag: 'CLUB', title: 'Club & Night Party', confidence: 'LIVE', desc: 'Non-stop beats', source: 'UTSAV PANDE', pos: [2.3, -1.3, 0.9] },
+      { tag: 'CORP', title: 'Corporate Event', confidence: 'LIVE', desc: 'Launch, annual day, get-together', source: 'UTSAV PANDE', pos: [-2.2, -1.2, -0.7] }
+    ];
+
+    let activeAttrIndex = 0;
+    
+    function selectGraphAttribute(index) {
+      activeAttrIndex = index;
+      const attr = graphAttributes[index];
+      document.getElementById('inspectorTag').textContent = attr.tag;
+      document.getElementById('inspectorTitle').textContent = attr.title;
+      document.getElementById('inspectorConfidence').textContent = attr.confidence;
+      document.getElementById('inspectorDesc').textContent = attr.desc;
+      document.getElementById('inspectorSource').textContent = attr.source;
+
+      document.querySelectorAll('.graph-pill-btn').forEach((btn, i) => {
+        if (i === index) {
+          btn.classList.add('bg-amberGlow', 'text-black', 'border-amberGlow');
+          btn.classList.remove('bg-black/70', 'text-white', 'border-white/15');
+        } else {
+          btn.classList.remove('bg-amberGlow', 'text-black', 'border-amberGlow');
+          btn.classList.add('bg-black/70', 'text-white', 'border-white/15');
+        }
+      });
+
+      document.querySelectorAll('.gnode').forEach((g, i) => {
+        g.classList.toggle('active', i === index);
+      });
+    }
+
+    function initThreeGraph() {
+      const container = document.getElementById('threeGraphContainer');
+      const btnWrap = document.getElementById('graphNodeButtons');
+      graphAttributes.forEach((attr, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'graph-pill-btn px-3 py-1 rounded-full font-mono text-[11px] border transition cursor-pointer ' +
+          (idx === 0 ? 'bg-amberGlow text-black border-amberGlow' : 'bg-black/70 text-white border-white/15 hover:border-amberGlow');
+        btn.textContent = attr.tag;
+        btn.onclick = () => selectGraphAttribute(idx);
+        btnWrap.appendChild(btn);
+      });
+      const hex = (cx, cy, r) => Array.from({ length: 6 }, (_, i) => {
+        const a = Math.PI / 3 * i; return (cx + r * Math.cos(a)).toFixed(1) + ',' + (cy + r * Math.sin(a)).toFixed(1);
+      }).join(' ');
+      const C = [400, 230];
+      const P = [[640, 120], [160, 130], [630, 345], [170, 340]];
+      let svg = '<svg viewBox="0 0 800 460" class="w-full h-full" preserveAspectRatio="xMidYMid meet">';
+      P.slice(0, graphAttributes.length).forEach((pt, i) => {
+        svg += '<line x1="' + C[0] + '" y1="' + C[1] + '" x2="' + pt[0] + '" y2="' + pt[1] + '" stroke="#F6B94D" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 8" class="gline"/>';
+      });
+      svg += '<g class="gcenter"><polygon points="' + hex(C[0], C[1], 78) + '" fill="#F6B94D" stroke="#FFE299" stroke-width="3"/><polygon points="' + hex(C[0], C[1], 100) + '" fill="none" stroke="#FFE299" stroke-opacity="0.5" stroke-width="2"/><text x="400" y="238" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#111">UP</text></g>';
+      P.slice(0, graphAttributes.length).forEach((pt, i) => {
+        svg += '<g class="gnode" data-i="' + i + '" style="cursor:pointer"><polygon points="' + hex(pt[0], pt[1], 46) + '" fill="#1E1E1E" stroke="#F6B94D" stroke-width="2.5"/><text x="' + pt[0] + '" y="' + (pt[1] + 5) + '" text-anchor="middle" font-family="monospace" font-size="15" font-weight="600" fill="#F6B94D">' + graphAttributes[i].tag + '</text></g>';
+      });
+      svg += '</svg>';
+      container.innerHTML = svg;
+      container.querySelectorAll('.gnode').forEach(g => g.addEventListener('click', () => selectGraphAttribute(+g.dataset.i)));
+      selectGraphAttribute(0);
+    }
+
+    /* 4. CAPABILITY CARDS */
+    const aminaRecords = [
+      { count: '1 / 3', a: 'Naam', b: 'Phone number' },
+      { count: '2 / 3', a: 'Email', b: 'Event ki date' },
+      { count: '3 / 3', a: 'Gender', b: 'Kuch aur batana hai?' }
+    ];
+    let aminaIdx = 0;
+    function cycleAminaData() {
+      aminaIdx = (aminaIdx + 1) % aminaRecords.length;
+      const rec = aminaRecords[aminaIdx];
+      document.getElementById('aminaCounter').textContent = rec.count;
+      document.getElementById('aminaPhone').textContent = rec.a;
+      document.getElementById('aminaAddress').textContent = rec.b;
+    }
+    function triggerMatchPulse() {
+      const scores = ['NON-STOP BEATS', 'PARTY KI JAAN', 'MUSIC KA TOOFAN'];
+      document.getElementById('matchScoreText').textContent = scores[Math.floor(Math.random() * scores.length)];
+    }
+
+    /* 5. COVERAGE MAP */
+    const countryData = [
+      { code: 'CLUB', region: 'NON-STOP BEATS', coverage: 'CLUB & NIGHT PARTY', latency: 'UTSAV PANDE' },
+      { code: 'SHAADI', region: 'BARAAT SE RECEPTION TAK', coverage: 'SHAADI & SANGEET', latency: 'UTSAV PANDE' },
+      { code: 'BIRTHDAY', region: 'HAR UMAR KE LIYE PLAYLIST', coverage: 'BIRTHDAY PARTY', latency: 'UTSAV PANDE' },
+      { code: 'CORPORATE', region: 'LAUNCH, ANNUAL DAY, GET-TOGETHER', coverage: 'CORPORATE EVENT', latency: 'UTSAV PANDE' }
+    ];
+    let activeCountryIdx = 0;
+
+    function selectCountry(code) {
+      const idx = countryData.findIndex(c => c.code === code);
+      if (idx === -1) return;
+      activeCountryIdx = idx;
+      const data = countryData[idx];
+      document.getElementById('activeCountryPill').textContent = data.code;
+      document.getElementById('countryRegionLabel').textContent = data.region;
+      document.getElementById('countryCoverageStat').textContent = data.coverage;
+      document.getElementById('countryLatencyStat').textContent = data.latency;
+
+      document.querySelectorAll('.map-polygon').forEach(poly => {
+        poly.classList.toggle('active', poly.getAttribute('data-country') === code);
+      });
+      document.querySelectorAll('.country-select-btn').forEach(btn => {
+        if (btn.getAttribute('data-code') === code) {
+          btn.classList.add('bg-amberGlow', 'text-black', 'border-amberGlow');
+          btn.classList.remove('bg-white/5', 'text-neutral-300', 'border-white/10');
+        } else {
+          btn.classList.remove('bg-amberGlow', 'text-black', 'border-amberGlow');
+          btn.classList.add('bg-white/5', 'text-neutral-300', 'border-white/10');
+        }
+      });
+    }
+    function cycleNextCountry() {
+      selectCountry(countryData[(activeCountryIdx + 1) % countryData.length].code);
+    }
+    function initCoverageMap() {
+      const btnContainer = document.getElementById('countryButtons');
+      countryData.forEach(c => {
+        const btn = document.createElement('button');
+        btn.setAttribute('data-code', c.code);
+        btn.className = 'country-select-btn px-3.5 py-1.5 rounded-full font-mono text-[11px] tracking-wider border transition cursor-pointer ' +
+          (c.code === 'CLUB' ? 'bg-amberGlow text-black border-amberGlow' : 'bg-white/5 text-neutral-300 border-white/10 hover:border-amberGlow');
+        btn.textContent = c.code;
+        btn.onclick = () => selectCountry(c.code);
+        btnContainer.appendChild(btn);
+      });
+      document.querySelectorAll('.map-polygon').forEach(poly => {
+        poly.addEventListener('click', () => selectCountry(poly.getAttribute('data-country')));
+      });
+    }
+
+    /* 6. SCROLL OBSERVERS */
+    function initScrollObservers() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('in-view'); });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
+
+      const header = document.getElementById('mainHeader');
+      const graphSection = document.getElementById('graph-section');
+      const contactBtn = document.getElementById('headerContactBtn');
+
+      let tick = false;
+      window.addEventListener('scroll', () => {
+        if (tick) return; tick = true;
+        requestAnimationFrame(() => { tick = false;
+        const graphTop = graphSection.getBoundingClientRect().top;
+        if (graphTop <= 72) {
+          header.classList.remove('bg-offwhite/85', 'text-[#111111]', 'border-black/5');
+          header.classList.add('bg-[#0A0A0A]/85', 'text-white', 'border-white/10');
+          contactBtn.classList.remove('bg-[#111111]', 'text-white');
+          contactBtn.classList.add('bg-white', 'text-[#111111]');
+        } else {
+          header.classList.add('bg-offwhite/85', 'text-[#111111]', 'border-black/5');
+          header.classList.remove('bg-[#0A0A0A]/85', 'text-white', 'border-white/10');
+          contactBtn.classList.add('bg-[#111111]', 'text-white');
+          contactBtn.classList.remove('bg-white', 'text-[#111111]');
+        }
+        });
+      }, { passive: true });
+    }
+
+    /* 7. DRAWER & MODALS */
+    function toggleNavDrawer() {
+      const drawer = document.getElementById('navDrawer');
+      drawer.classList.toggle('hidden');
+      drawer.classList.toggle('flex');
+    }
+    function openContactModal() {
+      const m = document.getElementById('contactModal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeContactModal() {
+      const m = document.getElementById('contactModal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    }
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const n = document.getElementById('contactName').value.trim();
+      const ok = document.getElementById('contactSuccess');
+      ok.textContent = 'Shukriya ' + n + '! Aapki request mil gayi. Utsav jald hi aapko phone ya email par contact karenge.';
+      document.getElementById('contactForm').classList.add('hidden');
+      ok.classList.remove('hidden');
+      setTimeout(() => {
+        closeContactModal();
+        document.getElementById('contactForm').reset();
+        document.getElementById('contactForm').classList.remove('hidden');
+        ok.classList.add('hidden');
+      }, 6000);
+    }
+
+    function openApiModal() { openContactModal(); }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      runPreloader();
+      initHeroEffects();
+      initThreeGraph();
+      initCoverageMap();
+      initScrollObservers();
+    });
+  </script>
+</body>
+</html>
